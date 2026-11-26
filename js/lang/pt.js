@@ -228,6 +228,7 @@
     "footer.tag": "Apontando a Flórida para Jesus Cristo — guia, Salvador e Rei que vem. Estudos bíblicos, livros e oração gratuitos, em nove idiomas.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
     "footer.made": "Site pelo Dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.fastlab": "Site feito por",
     "wa.general": "Olá! Encontrei o site de vocês e gostaria de saber mais sobre a Florida Advent Missionaries.",
     "wa.study": "Olá! Gostaria de começar um estudo bíblico gratuito. Meu nome é:",
     "wa.book": "Olá! Gostaria de receber um exemplar impresso grátis do livro Caminho a Cristo. Meu nome e endereço são:",

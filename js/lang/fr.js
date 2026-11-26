@@ -228,6 +228,7 @@
     "footer.tag": "Orienter la Floride vers Jésus-Christ : guide, Sauveur et Roi qui vient. Études bibliques, livres et prière gratuits, en neuf langues.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
     "footer.made": "Site réalisé par le Dr Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.fastlab": "Site réalisé par",
     "wa.general": "Bonjour ! J'ai trouvé votre site web et j'aimerais en savoir plus sur Florida Advent Missionaries.",
     "wa.study": "Bonjour ! J'aimerais commencer une étude biblique gratuite. Mon nom est :",
     "wa.book": "Bonjour ! J'aimerais recevoir un exemplaire imprimé gratuit du livre Vers Jésus. Mon nom et mon adresse sont :",

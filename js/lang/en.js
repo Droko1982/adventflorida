@@ -228,6 +228,7 @@
     "footer.tag": "Pointing Florida to Jesus Christ — guide, Saviour and coming King. Free Bible studies, free books, free prayer, in nine languages.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
     "footer.made": "Site by Dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.fastlab": "Website by",
     "wa.general": "Hello! I found your website and I would like to know more about Florida Advent Missionaries.",
     "wa.study": "Hello! I would like to start a free Bible study. My name is:",
     "wa.book": "Hello! I would like to receive a free printed copy of Steps to Christ. My name and address are:",

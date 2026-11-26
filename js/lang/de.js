@@ -228,6 +228,7 @@
     "footer.tag": "Wir weisen Florida auf Jesus Christus hin — Wegweiser, Retter und kommender König. Kostenlose Bibelstunden, Bücher und Gebet, in neun Sprachen.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
     "footer.made": "Website von Dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.fastlab": "Website von",
     "wa.general": "Hallo! Ich habe Ihre Website gefunden und möchte gern mehr über Florida Advent Missionaries erfahren.",
     "wa.study": "Hallo! Ich möchte gern eine kostenlose Bibelstunde beginnen. Mein Name ist:",
     "wa.book": "Hallo! Ich möchte gern ein kostenloses gedrucktes Exemplar von Der bessere Weg erhalten. Mein Name und meine Adresse:",

@@ -228,6 +228,7 @@
     "footer.tag": "N ap montre Florid Jezikri — gid, Sovè ak Wa k ap vini an. Etid biblik, liv ak lapriyè gratis, nan nèf lang.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
     "footer.made": "Sit la fèt pa Dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.fastlab": "Sit la fèt pa",
     "wa.general": "Bonjou! Mwen jwenn sitwèb nou an epi mwen ta renmen konnen plis sou Florida Advent Missionaries.",
     "wa.study": "Bonjou! Mwen ta renmen kòmanse yon etid biblik gratis. Non mwen se:",
     "wa.book": "Bonjou! Mwen ta renmen resevwa yon kopi enprime gratis liv Vin Jwenn Kris la. Non ak adrès mwen se:",
