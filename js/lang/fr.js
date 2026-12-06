@@ -227,7 +227,7 @@
     "footer.disclaimer": "Florida Advent Missionaries Inc. est une organisation missionnaire laïque indépendante 501(c)(3). Nous partageons la foi de l'Église adventiste du septième jour et travaillons aux côtés des communautés locales, mais nous ne sommes pas un bureau de fédération et nous ne parlons pas au nom de la dénomination.",
     "footer.tag": "Orienter la Floride vers Jésus-Christ : guide, Sauveur et Roi qui vient. Études bibliques, livres et prière gratuits, en neuf langues.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
-    "footer.made": "Site réalisé par le Dr Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.made": "Soli Deo gloria",
     "footer.fastlab": "Site réalisé par",
     "wa.general": "Bonjour ! J'ai trouvé votre site web et j'aimerais en savoir plus sur Florida Advent Missionaries.",
     "wa.study": "Bonjour ! J'aimerais commencer une étude biblique gratuite. Mon nom est :",

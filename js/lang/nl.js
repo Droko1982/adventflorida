@@ -227,7 +227,7 @@
     "footer.disclaimer": "Florida Advent Missionaries Inc. is een onafhankelijke 501(c)(3)-lekenzendingsorganisatie. Wij delen het geloof van de Kerk der Zevendedagsadventisten en werken samen met plaatselijke gemeenten, maar we zijn geen conferentiekantoor en spreken niet namens het kerkgenootschap.",
     "footer.tag": "Florida wijzen op Jezus Christus — gids, Redder en komende Koning. Gratis bijbelstudies, boeken en gebed, in negen talen.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
-    "footer.made": "Site door dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.made": "Soli Deo gloria",
     "footer.fastlab": "Website door",
     "wa.general": "Hallo! Ik heb uw website gevonden en wil graag meer weten over Florida Advent Missionaries.",
     "wa.study": "Hallo! Ik wil graag een gratis bijbelstudie beginnen. Mijn naam is:",

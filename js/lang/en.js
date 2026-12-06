@@ -227,7 +227,7 @@
     "footer.disclaimer": "Florida Advent Missionaries Inc. is an independent 501(c)(3) lay missionary organisation. We share the faith of the Seventh-day Adventist Church and work alongside local congregations, but we are not a conference office and we do not speak on behalf of the denomination.",
     "footer.tag": "Pointing Florida to Jesus Christ — guide, Saviour and coming King. Free Bible studies, free books, free prayer, in nine languages.",
     "footer.rights": "© {year} Florida Advent Missionaries Inc. · EIN 81-1180614",
-    "footer.made": "Site by Dr. Mauricio Rodríguez Herrera · Soli Deo gloria",
+    "footer.made": "Soli Deo gloria",
     "footer.fastlab": "Website by",
     "wa.general": "Hello! I found your website and I would like to know more about Florida Advent Missionaries.",
     "wa.study": "Hello! I would like to start a free Bible study. My name is:",
